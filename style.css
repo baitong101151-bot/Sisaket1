@@ -1,0 +1,30 @@
+header{
+    background-color: #3d95cf;
+}
+header a{
+    color: white;
+    font-size: 18px;
+}
+header a:hover,
+header a:focus{
+    background: white;
+    color: black;
+}
+.banner{
+    background: #61a1cc;
+    text-align: center;
+    color: white;
+    padding-top: 140px;
+    padding-bottom: 140px;
+}
+footer{
+    background: #196496;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    color: white;
+    font-size: 24px;
+}
+footer a{
+    color: white;
+    font-size: 20px;
+}
